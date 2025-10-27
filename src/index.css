@@ -1,0 +1,36 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #0f1216;
+  color: #e6edf3;
+  margin: 0;
+  padding: 2rem;
+}
+
+.panel {
+  background: #161a20;
+  border: 1px solid #242b36;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+input,
+textarea {
+  width: 100%;
+  background: #1d2128;
+  border: 1px solid #333;
+  color: #e6edf3;
+  border-radius: 6px;
+  padding: 0.6rem;
+}
+
+.output {
+  background: #1d2128;
+  border-radius: 6px;
+  padding: 1rem;
+  min-height: 120px;
+}
+
+mark {
+  background: #fff3bf;
+  color: #000;
+}
